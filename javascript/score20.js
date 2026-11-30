@@ -78,7 +78,7 @@ function calculatescore() {
     const rawInput = parseFloat(document.getElementById(`area${i}`).value);
     if (isNaN(rawInput)) continue;
 
-    const input = ((mode === "simple") ? rawInput * 10000 : rawInput) / 2
+    const input = ((mode === "simple") ? rawInput * 10000 : rawInput) / 2;
     const base = (i === 5) ? 32500000 : 27500000;
     const add = alg(input);
     const score = Math.round(base + add);
