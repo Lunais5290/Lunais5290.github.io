@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>るないすの森 - 永遠戦線 Lunatic スコア計算</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.ico">
+  <script src="javascript/score20.js"></script>
+
+  <a href="index.html">
+    <img src="images/header.png" class="header">
+  </a>
+</head>
+<body>
+  <h1>永遠戦線 Lunatic スコア計算 20億ver</h1>
+
+  <div class="note">
+    ・入力ボックスにオーバーダメージを入力してください<br>
+    ・出力結果には誤差がありますがほとんどの場合0.01%未満です<br>
+    <div class="notefooter">製作者X(旧Twitter):<a href="https://x.com/Lunais5290" target="_blank"><span style="color: blue;">Lunais5290</span></a></div>
+  </div>
+
+  <label>入力モード：</label>
+  <select id="mode">
+    <option value="simple">万単位入力</option>
+    <option value="full">フル入力</option>
+  </select>
+  
+  <div class="list-overdamege">
+    エリア1：<input type="number" id="area1" />
+    <span class="areascore" id="out1">→</span>
+  </div>
+  <div class="list-overdamege">
+    エリア2：<input type="number" id="area2" />
+    <span class="areascore" id="out2">→</span>
+  </div>
+  <div class="list-overdamege">
+    エリア3：<input type="number" id="area3" />
+    <span class="areascore" id="out3">→</span>
+  </div>
+  <div class="list-overdamege">
+    エリア4：<input type="number" id="area4" />
+    <span class="areascore" id="out4">→</span>
+  </div>
+  <div class="list-overdamege">
+    エリア5：<input type="number" id="area5" />
+    <span class="areascore" id="out5">→</span>
+  </div>
+
+  <details class="option">
+    <summary>追加設定</summary>
+    <div class="decreasescore">
+    スコア減点量：<input type="number" id="decreasescore" />
+  </div>
+  </details>
+
+  <div class="total" id="outputscore">合計スコア：</div>
+  
+  <div class="calculate">
+    <button onclick="calculatescore()">計算する</button>
+  </div>
+
+  <hr>
+  
+  <div>
+    更新履歴<br>
+    2026/11/30 ver.1.0.0 公開。<br>
+  </div>
+</body>
+</html>
