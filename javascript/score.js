@@ -70,6 +70,7 @@ function alg(x) {
 }
 
 function calculatescore() {
+  const overdamageLimit = Number(document.getElementById("overdamage-limit").value) || 2;
   const mode = document.getElementById("mode").value;
   const decrease = Number(document.getElementById("decreasescore").value) || 0;
   let total = 0;
@@ -78,7 +79,12 @@ function calculatescore() {
     const rawInput = parseFloat(document.getElementById(`area${i}`).value);
     if (isNaN(rawInput)) continue;
 
-    const input = (mode === "simple") ? rawInput * 10000 : rawInput;
+    const convertedInput = mode === "oku"
+      ? rawInput * 100000000
+      : mode === "man"
+        ? rawInput * 10000
+        : rawInput;
+    const input = convertedInput / overdamageLimit;
     const base = (i === 5) ? 32500000 : 27500000;
     const add = alg(input);
     const score = Math.round(base + add);
