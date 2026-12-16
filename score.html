@@ -21,9 +21,16 @@
     <div class="notefooter">製作者X(旧Twitter):<a href="https://x.com/Lunais5290" target="_blank"><span style="color: blue;">Lunais5290</span></a></div>
   </div>
 
+  <label>オーバーダメージ上限：</label>
+  <select id="overdamage-limit">
+    <option value="2">20億</option>
+    <option value="1">10億</option>
+  </select>
+  <br>
   <label>入力モード：</label>
   <select id="mode">
-    <option value="simple">万単位入力</option>
+    <option value="oku">億単位入力</option>
+    <option value="man" selected>万単位入力</option>
     <option value="full">フル入力</option>
   </select>
   
@@ -65,6 +72,9 @@
   
   <div>
     更新履歴<br>
+    2026/12/17 ver.1.2.0 以下の機能追加を行いました。<br>
+    ・オーバーダメージ上限設定を追加。<br>
+    ・入力モードに億単位入力を追加。（初期選択は万単位入力のまま）<br>
     2026/09/14 ver.1.1.3 計算処理部分更新、精度向上および文章表記変更。<br>
     2026/08/30 ver.1.1.2 精度向上。<br>
     2026/05/26 ver.1.1.1 精度向上。<br>
